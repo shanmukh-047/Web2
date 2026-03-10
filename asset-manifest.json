@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.js": "/Beauty/static/js/main.591ac59e.js",
-    "index.html": "/Beauty/index.html",
-    "main.591ac59e.js.map": "/Beauty/static/js/main.591ac59e.js.map"
+    "main.js": "/Web2/static/js/main.591ac59e.js",
+    "index.html": "/Web2/index.html",
+    "main.591ac59e.js.map": "/Web2/static/js/main.591ac59e.js.map"
   },
   "entrypoints": [
     "static/js/main.591ac59e.js"
